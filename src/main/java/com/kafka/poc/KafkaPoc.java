@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class PocForKafkaWithSpringBootApplication {
+public class KafkaPoc {
 
 	public static void main(String[] args) {
-		SpringApplication.run(PocForKafkaWithSpringBootApplication.class, args);
+		SpringApplication.run(KafkaPoc.class, args);
 	}
 
 }
